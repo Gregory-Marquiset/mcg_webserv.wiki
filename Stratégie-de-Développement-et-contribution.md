@@ -24,6 +24,7 @@ Pour garantir un processus de développement professionnel et fluide, la straté
 
 Pour assurer une collaboration efficace :
 
+- Utilisation régulière des outils [github project](https://github.com/users/Gregory-Marquiset/projects/1/views/1) mis en place.
 - Respectez la convention de nommage qui reste a établire.
 - Utilisez les pull requests pour les revues de code avant toute fusion dans les branches `main` et `develop`.
 - Communiquez sur les progrès lors de points d'équipe réguliers.
