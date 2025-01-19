@@ -1,5 +1,3 @@
-# Introduction et Objectifs du Projet Webserv
-
 ## 🌟 Introduction
 
 Le projet **Webserv** est une initiative majeure de l'école 42 visant à approfondir la compréhension des protocoles réseau et de la programmation système. L'objectif principal est de concevoir et de développer un serveur HTTP conforme à la spécification HTTP/1.1, écrit en C++ 98.
