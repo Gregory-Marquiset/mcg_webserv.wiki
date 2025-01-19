@@ -1,5 +1,3 @@
-# Stratégie de Développement et Contribution
-
 ## ⚙️ Stratégie de Développement (CI/CD)
 
 Pour garantir un processus de développement professionnel et fluide, la stratégie CI/CD suivante sera mise en place :
