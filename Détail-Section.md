@@ -1,4 +1,3 @@
-# 🔎 Section Détail
 Bienvenue dans la section détail, ce document a pour objectif de détailler les étapes et outils clef du projet afin de guider chaque membre de l'équipe et d'aider a mieut comprendre les différente notion aborder par le projet.
 
 ---
