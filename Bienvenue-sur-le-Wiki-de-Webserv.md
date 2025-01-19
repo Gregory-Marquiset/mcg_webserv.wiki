@@ -1,5 +1,3 @@
-# Bienvenue sur le Wiki de Webserv
-
 Bienvenue dans le wiki du projet **Webserv**, un serveur HTTP écrit en C++ 98 dans le cadre des projets de l'école 42. Ce wiki centralise toutes les informations nécessaires pour comprendre, développer, et tester ce projet.
 
 ---
