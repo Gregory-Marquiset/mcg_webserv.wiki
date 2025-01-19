@@ -12,7 +12,5 @@ Bienvenue dans le wiki du projet **Webserv**, un serveur HTTP écrit en C++ 98 d
 ### 🔎 Détail des notions
 - [**Section Détail**](https://github.com/Gregory-Marquiset/mcg_webserv/wiki/D%C3%A9tail-Section) : Accédez à une explication approfondie des éléments techniques du projet, comme les fichiers de configuration, les méthodes HTTP, la gestion des sessions, et plus encore.
 
----
-
-## 💬 Collaboration
-Ce projet est collaboratif et est donc développé conjointement avec [**Marie Langlois**](https://github.com/mlanglois26) (malanglo) et [**Charles-Louis Dutel**](https://github.com/WPMad51) (cdutel) 
+### 🗺️ Strategie et contribution
+- [**Stratégie de Développement et contribution**](https://github.com/Gregory-Marquiset/mcg_webserv/wiki/Strat%C3%A9gie-de-D%C3%A9veloppement-et-contribution) : Notre CI/CD en détail et la gestion de nos contributions pour un code compréhensible et ajustable par tous les membres du projet.
